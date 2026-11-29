@@ -1,5 +1,58 @@
 [
   {
+    "id": "pal-mx1c91oq",
+    "name": "Tropical Breeze Nov 29",
+    "category": "analogous",
+    "createdAt": "2026-11-29T04:27:50.857Z",
+    "likes": 323,
+    "tags": [
+      "analogous",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#DE7DCC",
+        "hsl": [
+          311,
+          59,
+          68
+        ],
+        "name": "Neon Magenta",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#DA3469",
+        "hsl": [
+          341,
+          69,
+          53
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#BF3A1D",
+        "hsl": [
+          11,
+          74,
+          43
+        ],
+        "name": "Velvet Ruby",
+        "contrast": "light"
+      },
+      {
+        "hex": "#6E5621",
+        "hsl": [
+          41,
+          54,
+          28
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-mwzyui33",
     "name": "Tropical Breeze Nov 28",
     "category": "complementary",
