@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mx2srvdz",
+    "name": "Deep Velocity Nov 30",
+    "category": "triadic",
+    "createdAt": "2026-11-30T04:58:09.190Z",
+    "likes": 219,
+    "tags": [
+      "triadic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#52DCF4",
+        "hsl": [
+          189,
+          88,
+          64
+        ],
+        "name": "Cyan Splash",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F881E6",
+        "hsl": [
+          309,
+          90,
+          74
+        ],
+        "name": "Neon Magenta",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#C1DE1B",
+        "hsl": [
+          69,
+          78,
+          49
+        ],
+        "name": "Bronze Topaz",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#E1F1F4",
+        "hsl": [
+          189,
+          48,
+          92
+        ],
+        "name": "Aqua Vapor",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mx1c91oq",
     "name": "Tropical Breeze Nov 29",
     "category": "analogous",
