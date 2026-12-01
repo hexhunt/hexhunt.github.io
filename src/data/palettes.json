@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mx4p5oii",
+    "name": "Prism Mirage Dec 1",
+    "category": "tetradic",
+    "createdAt": "2026-12-01T12:52:27.353Z",
+    "likes": 351,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#2D4EF0",
+        "hsl": [
+          230,
+          87,
+          56
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#D980EA",
+        "hsl": [
+          290,
+          72,
+          71
+        ],
+        "name": "Neon Magenta",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#E5C006",
+        "hsl": [
+          50,
+          95,
+          46
+        ],
+        "name": "Bronze Topaz",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#DBF5D6",
+        "hsl": [
+          110,
+          62,
+          90
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mx2srvdz",
     "name": "Deep Velocity Nov 30",
     "category": "triadic",
