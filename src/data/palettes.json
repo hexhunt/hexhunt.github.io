@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mx6hsrnd",
+    "name": "Autumn Hearth Dec 2",
+    "category": "monochromatic",
+    "createdAt": "2026-12-02T19:01:59.929Z",
+    "likes": 274,
+    "tags": [
+      "monochromatic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#050CC7",
+        "hsl": [
+          238,
+          95,
+          40
+        ],
+        "name": "Midnight Navy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#5358F9",
+        "hsl": [
+          238,
+          93,
+          65
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#9B9EF3",
+        "hsl": [
+          238,
+          78,
+          78
+        ],
+        "name": "Sky Glaze",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#E3E3F8",
+        "hsl": [
+          238,
+          58,
+          93
+        ],
+        "name": "Sky Glaze",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mx4p5oii",
     "name": "Prism Mirage Dec 1",
     "category": "tetradic",
