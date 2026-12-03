@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mx855jw8",
+    "name": "Citrus Splash Dec 3",
+    "category": "complementary",
+    "createdAt": "2026-12-03T22:43:33.751Z",
+    "likes": 337,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#7FDD13",
+        "hsl": [
+          88,
+          84,
+          47
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#BBE58A",
+        "hsl": [
+          88,
+          64,
+          72
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#5806B7",
+        "hsl": [
+          268,
+          94,
+          37
+        ],
+        "name": "Imperial Indigo",
+        "contrast": "light"
+      },
+      {
+        "hex": "#C2A8E1",
+        "hsl": [
+          268,
+          49,
+          77
+        ],
+        "name": "Lilac Dream",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mx6hsrnd",
     "name": "Autumn Hearth Dec 2",
     "category": "monochromatic",
