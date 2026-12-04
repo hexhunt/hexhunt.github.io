@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mx8xig5b",
+    "name": "Moonlit Horizon Dec 4",
+    "category": "analogous",
+    "createdAt": "2026-12-04T11:57:24.671Z",
+    "likes": 298,
+    "tags": [
+      "analogous",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#EC98DD",
+        "hsl": [
+          311,
+          69,
+          76
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#EA4D7F",
+        "hsl": [
+          341,
+          79,
+          61
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#EB4019",
+        "hsl": [
+          11,
+          84,
+          51
+        ],
+        "name": "Crimson Pulse",
+        "contrast": "light"
+      },
+      {
+        "hex": "#977121",
+        "hsl": [
+          41,
+          64,
+          36
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-mx855jw8",
     "name": "Citrus Splash Dec 3",
     "category": "complementary",
