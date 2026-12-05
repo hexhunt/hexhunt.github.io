@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mx9y6g9u",
+    "name": "Amber Horizon Dec 5",
+    "category": "triadic",
+    "createdAt": "2026-12-05T05:03:50.753Z",
+    "likes": 304,
+    "tags": [
+      "triadic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#2EDC50",
+        "hsl": [
+          132,
+          71,
+          52
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#7254E8",
+        "hsl": [
+          252,
+          76,
+          62
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#983C25",
+        "hsl": [
+          12,
+          61,
+          37
+        ],
+        "name": "Velvet Ruby",
+        "contrast": "light"
+      },
+      {
+        "hex": "#E4F1E7",
+        "hsl": [
+          132,
+          31,
+          92
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mx8xig5b",
     "name": "Moonlit Horizon Dec 4",
     "category": "analogous",
