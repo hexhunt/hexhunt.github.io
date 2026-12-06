@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxbcxcgr",
+    "name": "Monochrome Elegance Dec 6",
+    "category": "tetradic",
+    "createdAt": "2026-12-06T04:44:26.330Z",
+    "likes": 303,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#E5C92A",
+        "hsl": [
+          51,
+          78,
+          53
+        ],
+        "name": "Golden Honey",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#89E17A",
+        "hsl": [
+          111,
+          63,
+          68
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#0D2ACE",
+        "hsl": [
+          231,
+          88,
+          43
+        ],
+        "name": "Midnight Navy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#EFD8F3",
+        "hsl": [
+          291,
+          53,
+          90
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mx9y6g9u",
     "name": "Amber Horizon Dec 5",
     "category": "triadic",
