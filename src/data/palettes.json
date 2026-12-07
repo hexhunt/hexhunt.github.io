@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxcszwrk",
+    "name": "Pistachio Glow Dec 7",
+    "category": "monochromatic",
+    "createdAt": "2026-12-07T05:02:05.984Z",
+    "likes": 272,
+    "tags": [
+      "monochromatic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#67380A",
+        "hsl": [
+          30,
+          83,
+          22
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      },
+      {
+        "hex": "#C97826",
+        "hsl": [
+          30,
+          68,
+          47
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      },
+      {
+        "hex": "#D5A676",
+        "hsl": [
+          30,
+          53,
+          65
+        ],
+        "name": "Vibrant Coral",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F3EDE7",
+        "hsl": [
+          30,
+          33,
+          93
+        ],
+        "name": "Warm Peach",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxbcxcgr",
     "name": "Monochrome Elegance Dec 6",
     "category": "tetradic",
