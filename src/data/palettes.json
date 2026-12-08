@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxegsqej",
+    "name": "Monochrome Elegance Dec 8",
+    "category": "complementary",
+    "createdAt": "2026-12-08T08:56:08.107Z",
+    "likes": 356,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#B00FEB",
+        "hsl": [
+          284,
+          88,
+          49
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#D290EA",
+        "hsl": [
+          284,
+          68,
+          74
+        ],
+        "name": "Electric Violet",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#37C205",
+        "hsl": [
+          104,
+          95,
+          39
+        ],
+        "name": "Deep Forest",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#BCE6AD",
+        "hsl": [
+          104,
+          53,
+          79
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxcszwrk",
     "name": "Pistachio Glow Dec 7",
     "category": "monochromatic",
