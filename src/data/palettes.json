@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxfv5gok",
+    "name": "Aurora Borealis Dec 9",
+    "category": "analogous",
+    "createdAt": "2026-12-09T08:25:42.835Z",
+    "likes": 253,
+    "tags": [
+      "analogous",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#D5A6F2",
+        "hsl": [
+          277,
+          74,
+          80
+        ],
+        "name": "Lilac Dream",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F15BDF",
+        "hsl": [
+          307,
+          84,
+          65
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F22674",
+        "hsl": [
+          337,
+          89,
+          55
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#AC3020",
+        "hsl": [
+          7,
+          69,
+          40
+        ],
+        "name": "Velvet Ruby",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-mxegsqej",
     "name": "Monochrome Elegance Dec 8",
     "category": "complementary",
