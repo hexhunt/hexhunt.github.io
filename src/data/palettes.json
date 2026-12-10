@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxhi58s8",
+    "name": "Volcanic Fire Dec 10",
+    "category": "triadic",
+    "createdAt": "2026-12-10T11:57:09.943Z",
+    "likes": 236,
+    "tags": [
+      "triadic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#47B2F0",
+        "hsl": [
+          202,
+          85,
+          61
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F872C7",
+        "hsl": [
+          322,
+          90,
+          71
+        ],
+        "name": "Neon Magenta",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#8DCD1D",
+        "hsl": [
+          82,
+          75,
+          46
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#E1EDF4",
+        "hsl": [
+          202,
+          45,
+          92
+        ],
+        "name": "Sky Glaze",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxfv5gok",
     "name": "Aurora Borealis Dec 9",
     "category": "analogous",
