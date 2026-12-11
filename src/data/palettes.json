@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxiz6iq4",
+    "name": "Nordic Frost Dec 11",
+    "category": "tetradic",
+    "createdAt": "2026-12-11T12:41:49.131Z",
+    "likes": 288,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#28AAEB",
+        "hsl": [
+          200,
+          83,
+          54
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#9E7AE6",
+        "hsl": [
+          260,
+          68,
+          69
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#D94D08",
+        "hsl": [
+          20,
+          93,
+          44
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      },
+      {
+        "hex": "#EAF4D7",
+        "hsl": [
+          80,
+          58,
+          90
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxhi58s8",
     "name": "Volcanic Fire Dec 10",
     "category": "triadic",
