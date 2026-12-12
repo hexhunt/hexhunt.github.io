@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxkf0mp3",
+    "name": "Nordic Frost Dec 12",
+    "category": "monochromatic",
+    "createdAt": "2026-12-12T12:52:54.374Z",
+    "likes": 257,
+    "tags": [
+      "monochromatic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#BD0567",
+        "hsl": [
+          328,
+          95,
+          38
+        ],
+        "name": "Plum Shadow",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F051A6",
+        "hsl": [
+          328,
+          84,
+          63
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#EEA0C9",
+        "hsl": [
+          328,
+          69,
+          78
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F6E4EE",
+        "hsl": [
+          328,
+          49,
+          93
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxiz6iq4",
     "name": "Nordic Frost Dec 11",
     "category": "tetradic",
