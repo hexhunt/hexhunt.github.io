@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxlprcnp",
+    "name": "Saffron Silk Dec 13",
+    "category": "complementary",
+    "createdAt": "2026-12-13T10:41:23.412Z",
+    "likes": 225,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#15D179",
+        "hsl": [
+          152,
+          82,
+          45
+        ],
+        "name": "Deep Forest",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#83E2B6",
+        "hsl": [
+          152,
+          62,
+          70
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#AB0754",
+        "hsl": [
+          332,
+          92,
+          35
+        ],
+        "name": "Plum Shadow",
+        "contrast": "light"
+      },
+      {
+        "hex": "#DDA1BD",
+        "hsl": [
+          332,
+          47,
+          75
+        ],
+        "name": "Neon Magenta",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxkf0mp3",
     "name": "Nordic Frost Dec 12",
     "category": "monochromatic",
