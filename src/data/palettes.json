@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxn6sjn9",
+    "name": "Matcha Cream Dec 14",
+    "category": "analogous",
+    "createdAt": "2026-12-14T11:25:58.772Z",
+    "likes": 337,
+    "tags": [
+      "analogous",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#B9E35F",
+        "hsl": [
+          79,
+          70,
+          63
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#3CDC18",
+        "hsl": [
+          109,
+          80,
+          48
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#0FB343",
+        "hsl": [
+          139,
+          85,
+          38
+        ],
+        "name": "Deep Forest",
+        "contrast": "light"
+      },
+      {
+        "hex": "#156153",
+        "hsl": [
+          169,
+          65,
+          23
+        ],
+        "name": "Teal Depth",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-mxlprcnp",
     "name": "Saffron Silk Dec 13",
     "category": "complementary",
