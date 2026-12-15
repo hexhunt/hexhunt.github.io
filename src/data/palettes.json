@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxoz81q9",
+    "name": "Autumn Hearth Dec 15",
+    "category": "triadic",
+    "createdAt": "2026-12-15T17:29:37.473Z",
+    "likes": 292,
+    "tags": [
+      "triadic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#25EF80",
+        "hsl": [
+          147,
+          86,
+          54
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#9B51F6",
+        "hsl": [
+          267,
+          90,
+          64
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#AF5C18",
+        "hsl": [
+          27,
+          76,
+          39
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      },
+      {
+        "hex": "#E1F4EA",
+        "hsl": [
+          147,
+          46,
+          92
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxn6sjn9",
     "name": "Matcha Cream Dec 14",
     "category": "analogous",
