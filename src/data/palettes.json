@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxpzoz1n",
+    "name": "Pacific Cascade Dec 16",
+    "category": "tetradic",
+    "createdAt": "2026-12-16T10:30:33.323Z",
+    "likes": 332,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#A523E7",
+        "hsl": [
+          280,
+          80,
+          52
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#E27499",
+        "hsl": [
+          340,
+          65,
+          67
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#4BCB0B",
+        "hsl": [
+          100,
+          90,
+          42
+        ],
+        "name": "Deep Forest",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#D7F4EA",
+        "hsl": [
+          160,
+          55,
+          90
+        ],
+        "name": "Aqua Vapor",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxoz81q9",
     "name": "Autumn Hearth Dec 15",
     "category": "triadic",
