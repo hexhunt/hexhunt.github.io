@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxr0tvlg",
+    "name": "Tokyo Sunset Dec 17",
+    "category": "monochromatic",
+    "createdAt": "2026-12-17T03:50:07.923Z",
+    "likes": 333,
+    "tags": [
+      "monochromatic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#036821",
+        "hsl": [
+          138,
+          95,
+          21
+        ],
+        "name": "Deep Forest",
+        "contrast": "light"
+      },
+      {
+        "hex": "#07E449",
+        "hsl": [
+          138,
+          94,
+          46
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#5BEC86",
+        "hsl": [
+          138,
+          79,
+          64
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#E3F8E9",
+        "hsl": [
+          138,
+          59,
+          93
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxpzoz1n",
     "name": "Pacific Cascade Dec 16",
     "category": "tetradic",
