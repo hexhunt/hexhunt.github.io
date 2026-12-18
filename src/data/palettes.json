@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxsemu5h",
+    "name": "Lilac Twilight Dec 18",
+    "category": "complementary",
+    "createdAt": "2026-12-18T03:04:20.261Z",
+    "likes": 316,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#E69141",
+        "hsl": [
+          29,
+          77,
+          58
+        ],
+        "name": "Vibrant Coral",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#ECD3BB",
+        "hsl": [
+          29,
+          57,
+          83
+        ],
+        "name": "Warm Peach",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#107EE5",
+        "hsl": [
+          209,
+          87,
+          48
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#D4E1ED",
+        "hsl": [
+          209,
+          42,
+          88
+        ],
+        "name": "Sky Glaze",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxr0tvlg",
     "name": "Tokyo Sunset Dec 17",
     "category": "monochromatic",
