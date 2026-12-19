@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxttvstf",
+    "name": "Emerald Grove Dec 19",
+    "category": "analogous",
+    "createdAt": "2026-12-19T02:58:58.851Z",
+    "likes": 268,
+    "tags": [
+      "analogous",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#AF9AEF",
+        "hsl": [
+          255,
+          73,
+          77
+        ],
+        "name": "Lilac Dream",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#C64EEF",
+        "hsl": [
+          285,
+          83,
+          62
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F019BA",
+        "hsl": [
+          315,
+          88,
+          52
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#9F1E3E",
+        "hsl": [
+          345,
+          68,
+          37
+        ],
+        "name": "Velvet Ruby",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-mxsemu5h",
     "name": "Lilac Twilight Dec 18",
     "category": "complementary",
