@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxv8szal",
+    "name": "Nordic Frost Dec 20",
+    "category": "triadic",
+    "createdAt": "2026-12-20T02:44:27.693Z",
+    "likes": 314,
+    "tags": [
+      "triadic",
+      "light",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#DF5D66",
+        "hsl": [
+          356,
+          67,
+          62
+        ],
+        "name": "Crimson Pulse",
+        "contrast": "light"
+      },
+      {
+        "hex": "#8BEB84",
+        "hsl": [
+          116,
+          72,
+          72
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#343DBC",
+        "hsl": [
+          236,
+          57,
+          47
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F0E5E6",
+        "hsl": [
+          356,
+          27,
+          92
+        ],
+        "name": "Blush Rose",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxttvstf",
     "name": "Emerald Grove Dec 19",
     "category": "analogous",
