@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxwosklx",
+    "name": "Lavender Haze Dec 21",
+    "category": "tetradic",
+    "createdAt": "2026-12-21T02:59:48.692Z",
+    "likes": 256,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#1916C5",
+        "hsl": [
+          241,
+          80,
+          43
+        ],
+        "name": "Midnight Navy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#DA4ED7",
+        "hsl": [
+          301,
+          65,
+          58
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#9DA008",
+        "hsl": [
+          61,
+          90,
+          33
+        ],
+        "name": "Bronze Topaz",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#D7F4D8",
+        "hsl": [
+          121,
+          55,
+          90
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxv8szal",
     "name": "Nordic Frost Dec 20",
     "category": "triadic",
