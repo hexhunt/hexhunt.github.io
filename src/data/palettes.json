@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mxzlp1vr",
+    "name": "Amber Horizon Dec 23",
+    "category": "complementary",
+    "createdAt": "2026-12-23T03:56:24.135Z",
+    "likes": 241,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#F80D67",
+        "hsl": [
+          337,
+          94,
+          51
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#EF95B7",
+        "hsl": [
+          337,
+          74,
+          76
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#05CC80",
+        "hsl": [
+          157,
+          95,
+          41
+        ],
+        "name": "Teal Depth",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#B2EBD5",
+        "hsl": [
+          157,
+          59,
+          81
+        ],
+        "name": "Aqua Vapor",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mxy80k6r",
     "name": "Autumn Hearth Dec 22",
     "category": "monochromatic",
