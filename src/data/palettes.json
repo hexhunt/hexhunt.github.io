@@ -1,5 +1,58 @@
 [
   {
+    "id": "pal-my1196ax",
+    "name": "Starlight Glade Dec 24",
+    "category": "analogous",
+    "createdAt": "2026-12-24T03:59:43.401Z",
+    "likes": 255,
+    "tags": [
+      "analogous",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#DAE298",
+        "hsl": [
+          66,
+          56,
+          74
+        ],
+        "name": "Golden Honey",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#89DB51",
+        "hsl": [
+          96,
+          66,
+          59
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#24D636",
+        "hsl": [
+          126,
+          71,
+          49
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#2A8360",
+        "hsl": [
+          156,
+          51,
+          34
+        ],
+        "name": "Teal Depth",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-mxzlp1vr",
     "name": "Amber Horizon Dec 23",
     "category": "complementary",
