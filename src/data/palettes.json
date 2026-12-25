@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-my2g7zva",
+    "name": "Pistachio Glow Dec 25",
+    "category": "triadic",
+    "createdAt": "2026-12-25T03:46:28.821Z",
+    "likes": 355,
+    "tags": [
+      "triadic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#F7CA59",
+        "hsl": [
+          43,
+          91,
+          66
+        ],
+        "name": "Vibrant Coral",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#8BF9DA",
+        "hsl": [
+          163,
+          90,
+          76
+        ],
+        "name": "Aqua Vapor",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#AE1DE7",
+        "hsl": [
+          283,
+          81,
+          51
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F5EFE0",
+        "hsl": [
+          43,
+          51,
+          92
+        ],
+        "name": "Warm Peach",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-my1196ax",
     "name": "Starlight Glade Dec 24",
     "category": "analogous",
