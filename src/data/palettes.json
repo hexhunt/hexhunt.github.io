@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-my3vl0tn",
+    "name": "Volcanic Fire Dec 26",
+    "category": "tetradic",
+    "createdAt": "2026-12-26T03:44:17.003Z",
+    "likes": 330,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#BBEF62",
+        "hsl": [
+          82,
+          81,
+          66
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#AFEFC6",
+        "hsl": [
+          142,
+          66,
+          81
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#7429F5",
+        "hsl": [
+          262,
+          91,
+          56
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F4D7E9",
+        "hsl": [
+          322,
+          56,
+          90
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-my2g7zva",
     "name": "Pistachio Glow Dec 25",
     "category": "triadic",
