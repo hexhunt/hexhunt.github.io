@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-my5a2dj4",
+    "name": "Deep Velocity Dec 27",
+    "category": "monochromatic",
+    "createdAt": "2026-12-27T03:17:27.423Z",
+    "likes": 351,
+    "tags": [
+      "monochromatic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#C20524",
+        "hsl": [
+          350,
+          95,
+          39
+        ],
+        "name": "Velvet Ruby",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F94D6A",
+        "hsl": [
+          350,
+          94,
+          64
+        ],
+        "name": "Crimson Pulse",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F39BA9",
+        "hsl": [
+          350,
+          79,
+          78
+        ],
+        "name": "Blush Rose",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F8E3E6",
+        "hsl": [
+          350,
+          59,
+          93
+        ],
+        "name": "Blush Rose",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-my3vl0tn",
     "name": "Volcanic Fire Dec 26",
     "category": "tetradic",
