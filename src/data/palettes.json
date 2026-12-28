@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-my6qm5qo",
+    "name": "Pacific Cascade Dec 28",
+    "category": "complementary",
+    "createdAt": "2026-12-28T03:48:30.479Z",
+    "likes": 319,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#5AEDC3",
+        "hsl": [
+          163,
+          80,
+          64
+        ],
+        "name": "Cyan Splash",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#CEF3E8",
+        "hsl": [
+          163,
+          60,
+          88
+        ],
+        "name": "Aqua Vapor",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F3205C",
+        "hsl": [
+          343,
+          90,
+          54
+        ],
+        "name": "Neon Magenta",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F4E1E7",
+        "hsl": [
+          343,
+          45,
+          92
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-my5a2dj4",
     "name": "Deep Velocity Dec 27",
     "category": "monochromatic",
