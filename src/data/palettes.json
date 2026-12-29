@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-my892c38",
+    "name": "Ocean Abyss Dec 29",
+    "category": "analogous",
+    "createdAt": "2026-12-29T05:12:44.467Z",
+    "likes": 241,
+    "tags": [
+      "analogous",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#A1D6EC",
+        "hsl": [
+          198,
+          67,
+          78
+        ],
+        "name": "Sky Glaze",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#5875E9",
+        "hsl": [
+          228,
+          77,
+          63
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#6025E9",
+        "hsl": [
+          258,
+          82,
+          53
+        ],
+        "name": "Electric Violet",
+        "contrast": "light"
+      },
+      {
+        "hex": "#85259D",
+        "hsl": [
+          288,
+          62,
+          38
+        ],
+        "name": "Imperial Indigo",
+        "contrast": "light"
+      }
+    ]
+  },
+  {
     "id": "pal-my6qm5qo",
     "name": "Pacific Cascade Dec 28",
     "category": "complementary",
