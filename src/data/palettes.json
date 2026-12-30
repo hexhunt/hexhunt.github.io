@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-my9lyreh",
+    "name": "Volcanic Fire Dec 30",
+    "category": "triadic",
+    "createdAt": "2026-12-30T04:01:38.872Z",
+    "likes": 321,
+    "tags": [
+      "triadic",
+      "vibrant",
+      "light"
+    ],
+    "colors": [
+      {
+        "hex": "#5FECB9",
+        "hsl": [
+          158,
+          79,
+          65
+        ],
+        "name": "Cyan Splash",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#CE8AF5",
+        "hsl": [
+          278,
+          84,
+          75
+        ],
+        "name": "Electric Violet",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#D79728",
+        "hsl": [
+          38,
+          69,
+          50
+        ],
+        "name": "Burnt Amber",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#E3F3ED",
+        "hsl": [
+          158,
+          39,
+          92
+        ],
+        "name": "Aqua Vapor",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-my892c38",
     "name": "Ocean Abyss Dec 29",
     "category": "analogous",
