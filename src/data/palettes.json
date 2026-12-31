@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-myb1tdci",
+    "name": "Nordic Frost Dec 31",
+    "category": "tetradic",
+    "createdAt": "2026-12-31T04:13:07.409Z",
+    "likes": 287,
+    "tags": [
+      "tetradic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#62B323",
+        "hsl": [
+          94,
+          67,
+          42
+        ],
+        "name": "Deep Forest",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#58CA99",
+        "hsl": [
+          154,
+          52,
+          57
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#5A1390",
+        "hsl": [
+          274,
+          77,
+          32
+        ],
+        "name": "Imperial Indigo",
+        "contrast": "light"
+      },
+      {
+        "hex": "#F0DBE4",
+        "hsl": [
+          334,
+          42,
+          90
+        ],
+        "name": "Sakura Pink",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-my9lyreh",
     "name": "Volcanic Fire Dec 30",
     "category": "triadic",
