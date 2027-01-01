@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mychxb7b",
+    "name": "Alpine Blossom Jan 1",
+    "category": "monochromatic",
+    "createdAt": "2027-01-01T04:31:51.287Z",
+    "likes": 271,
+    "tags": [
+      "monochromatic",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#658B04",
+        "hsl": [
+          77,
+          95,
+          28
+        ],
+        "name": "Deep Forest",
+        "contrast": "light"
+      },
+      {
+        "hex": "#B7F519",
+        "hsl": [
+          77,
+          92,
+          53
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#CEEE7C",
+        "hsl": [
+          77,
+          77,
+          71
+        ],
+        "name": "Emerald Spire",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#F2F7E3",
+        "hsl": [
+          77,
+          57,
+          93
+        ],
+        "name": "Fresh Mint",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-myb1tdci",
     "name": "Nordic Frost Dec 31",
     "category": "tetradic",
