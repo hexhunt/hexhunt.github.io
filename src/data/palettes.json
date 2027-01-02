@@ -1,5 +1,59 @@
 [
   {
+    "id": "pal-mydw5qpd",
+    "name": "Starlight Glade Jan 2",
+    "category": "complementary",
+    "createdAt": "2027-01-02T03:58:05.424Z",
+    "likes": 304,
+    "tags": [
+      "complementary",
+      "vibrant",
+      "modern"
+    ],
+    "colors": [
+      {
+        "hex": "#289ECC",
+        "hsl": [
+          197,
+          67,
+          48
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "light"
+      },
+      {
+        "hex": "#9AC8DB",
+        "hsl": [
+          197,
+          47,
+          73
+        ],
+        "name": "Cobalt Energy",
+        "contrast": "dark"
+      },
+      {
+        "hex": "#AC4116",
+        "hsl": [
+          17,
+          77,
+          38
+        ],
+        "name": "Burnt Amber",
+        "contrast": "light"
+      },
+      {
+        "hex": "#D9BFB5",
+        "hsl": [
+          17,
+          32,
+          78
+        ],
+        "name": "Warm Peach",
+        "contrast": "dark"
+      }
+    ]
+  },
+  {
     "id": "pal-mychxb7b",
     "name": "Alpine Blossom Jan 1",
     "category": "monochromatic",
